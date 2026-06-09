@@ -5,8 +5,18 @@ import ServiceCard from"../Components/ServiceCard"
 import MyButton from "../Components/MyButton";
 import { CiHeart } from "react-icons/ci";
 import { FaArrowRight } from "react-icons/fa";
+import { Swiper, SwiperSlide } from "swiper/react";
+import 'swiper/css';
+
 
 const Home = () => {
+
+  <Swiper
+  modules={[Navigation]}
+  navigation
+  spaceBetween={20}
+  slidesPerView={3}
+></Swiper>
   return (
     <>
       <Navbar />
@@ -196,25 +206,6 @@ const Home = () => {
 
     />
 
-    <ServiceCard
-      icon={<CiHeart size={60} />}
-      heading="WorldWide Tours"
-      para="WorldWide ToursDolor sit amet consectetur adipisicing elit. Non alias eum, suscipit 
-      expedita corrupti officiis debitis possimus nam laudantium beatae quidem dolore consequuntur 
-      voluptate rem reiciendis, omnis sequi harum earum."
-
-    />
- 
-
- <ServiceCard
-      icon={<CiHeart size={60} />}
-      heading="WorldWide Tours"
-      para="WorldWide ToursDolor sit amet consectetur adipisicing elit. Non alias eum, suscipit 
-      expedita corrupti officiis debitis possimus nam laudantium beatae quidem dolore consequuntur 
-      voluptate rem reiciendis, omnis sequi harum earum."
-
-    />
-
 
    
 </div>
@@ -257,74 +248,119 @@ const Home = () => {
 
   
 
-   <div className="flex img-container ">
+   <div className="flex img-container w-full py-10 ">
 
-        <div className="grid grid-cols-3 gap-4 auto-rows-[200px] w-full">
+       <div className="grid grid-cols-3 gap-10 px-10 w-full">
 
-  {/* Column 1 */}
   <img
     src="Images/destination-1.jpg"
     alt=""
-    className="w-full h-full object-cover rounded-lg"
+    className="w-full h-[250px] object-cover rounded-lg "
   />
 
-  {/* Column 2 */}
+   
+
   <img
     src="Images/destination-2.jpg"
     alt=""
-    className="w-full h-full object-cover rounded-lg"
+    className="w-full h-[250px] object-cover rounded-lg"
   />
 
-  {/* Column 3 */}
-  <img
-    src="Images/destination-4.jpg"
-    alt=""
-    className="w-full h-full object-cover rounded-lg"
-  />
 
-  {/* Column 1 Row 2 */}
-  <img
-    src="Images/destination-5.jpg"
-    alt=""
-    className="w-full h-full object-cover rounded-lg"
-  />
-
-  {/* Column 2 Row 2 */}
-  <img
-    src="Images/destination-6.jpg"
-    alt=""
-    className="w-full h-full object-cover rounded-lg"
-  />
-
-  {/* Column 3 Row 2 */}
-  <img
-    src="Images/destination-7.jpg"
-    alt=""
-    className="w-full h-full object-cover rounded-lg"
-  />
-
-  {/* Bada image - 2 rows lega */}
   <img
     src="Images/destination-9.jpg"
     alt=""
-    className="w-full h-full object-cover rounded-lg row-span-2"
+    className="w-full h-[520px] object-cover rounded-lg row-span-2"
   />
 
   <img
     src="Images/destination-8.jpg"
     alt=""
-    className="w-full h-full object-cover rounded-lg"
+    className="w-full h-[250px] object-cover rounded-lg"
   />
 
-</div>
 
-       
-         
+  <img
+    src="Images/destination-4.jpg"
+    alt=""
+    className="w-full h-[250px] object-cover rounded-lg"
+  />
 
-        
+  <img
+    src="Images/destination-5.jpg"
+    alt=""
+    className="w-full h-[250px] object-cover rounded-lg"
+  />
+
+  <img
+    src="Images/destination-6.jpg"
+    alt=""
+    className="w-full h-[250px] object-cover rounded-lg"
+  />
+
+  <img
+    src="Images/destination-7.jpg"
+    alt=""
+    className="w-full h-[250px] object-cover rounded-lg"
+  />
+
   
+</div>
    </div>
 
+   <div>
+    <h1 className="text-blue-950 px-10 ml-120 text-2xl font-bold">-----Explore Tour-----</h1>
+    <h2 className="text-5xl px-10 ml-120 py-3">The World</h2>
+    <p className="font-semibold justify-center items-center text-gray-500 ml-50">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum tempore nam, architecto doloremque velit explicabo? <br />
+    <span className="px-10"> Voluptate sunt eveniet fuga eligendi! Expedita laudantium fugiat corrupti eum cum 
+      repellat a laborum quasi.</span></p>
+      <div className="ml-100 flex gap-5 py-8  ">
+        <button className="bg-blue-950 h-12 px-5 rounded-4xl cursor-pointer text-white text-lg ">National Tour Category</button>
+      <button className="bg-blue-950 h-12 px-5 rounded-4xl cursor-pointer text-white text-lg ">International Tour Category</button>
+      </div>
+
+      <div className="grid grid-cols-3 gap-10 ml-10 px-10">
+        <img src="/Images/explore-tour-1.jpg" alt="" className="rounded"/>
+        <img src="/Images/explore-tour-2.jpg" alt="" className="rounded" />
+        <img src="/Images/explore-tour-3.jpg" alt="" className="rounded"/>
+        <img src="/Images/explore-tour-4.jpg" alt="" className="rounded"/>
+        <img src="/Images/explore-tour-5.jpg" alt="" className="rounded"/>
+        <img src="/Images/explore-tour-6.jpg" alt="" className="rounded" />
+      </div>
+   </div>
+
+
+{/* Packages */}
+
+    <div>
+      <h1 className="text-blue-950 font-bold text-5xl px-10 py-8 ml-100">
+        Awesome Packages
+      </h1>
+
+      <Swiper
+        spaceBetween={20}
+        slidesPerView={3}
+        grabCursor={true}
+      >
+        {[1, 2, 3, 4].map((item) => (
+          <SwiperSlide key={item}>
+            <div className="rounded overflow-hidden">
+              <img
+                src="/Images/explore-tour-2.jpg"
+                alt="tour"
+                className="w-full h-80 object-cover"
+              />
+            </div>
+          </SwiperSlide>
+        ))}
+      </Swiper>
+    </div>
+
+
+    <div>
+      
+    </div>
+  
 
     </>
   );
