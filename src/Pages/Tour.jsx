@@ -2,7 +2,8 @@ import React from 'react'
 
 const Tour = () => {
   return (
-    <div>Tour</div>
+    <div> this is Tour PAGE</div>
+    
   )
 }
 
