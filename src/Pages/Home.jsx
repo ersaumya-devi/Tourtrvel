@@ -5,11 +5,21 @@ import ServiceCard from"../Components/ServiceCard"
 import MyButton from "../Components/MyButton";
 import { CiHeart } from "react-icons/ci";
 import { FaArrowRight } from "react-icons/fa";
+import { IoMdContact } from "react-icons/io";
+import { MdLocationPin } from "react-icons/md";
+import { SlCalender } from "react-icons/sl";
 import { Swiper, SwiperSlide } from "swiper/react";
 import 'swiper/css';
+import PackageCard from "../Components/PackageCard";
+import Gallery from "../Components/Gallery";
+import BookingSection from "../Components/BookingSection";
+import BlogSection from "../Components/BlogSection";
+import Footer from "../Components/Footer";
 
 
 const Home = () => {
+
+
 
   <Swiper
   modules={[Navigation]}
@@ -52,7 +62,7 @@ const Home = () => {
           Or browse the highlights
         </h2>
 
-        //button
+       
         
         <div className="button-section flex ml-10 gap-5">
           <button className="px-10 hover:bg-red-500 hover:text-white rounded h-14 bg-amber-50">
@@ -213,8 +223,6 @@ const Home = () => {
        hover:bg-gray-100 hover:text-blue-950 transition-all hover:font-bold border duration-500 ">Read More</button>
 </div>
 
-
-
    <div className=" py-5">
     <h1 className="text-3xl text-blue-950 px-10 ml-118">-----Destination-----</h1>
     <h2 className="text-4xl font-bold ml-115 py-3">Popular Destination</h2>
@@ -331,37 +339,50 @@ const Home = () => {
 
 
 {/* Packages */}
+         <div className="py-10">
+          <h2 className="text-center text-3xl text-blue-950 py-1">---Packages---</h2>
+              <h1 className="text-4xl px-10 text-center font-bold py-2">Awesome Packages</h1>
 
-    <div>
-      <h1 className="text-blue-950 font-bold text-5xl px-10 py-8 ml-100">
-        Awesome Packages
-      </h1>
-
-      <Swiper
-        spaceBetween={20}
-        slidesPerView={3}
-        grabCursor={true}
-      >
-        {[1, 2, 3, 4].map((item) => (
-          <SwiperSlide key={item}>
-            <div className="rounded overflow-hidden">
-              <img
-                src="/Images/explore-tour-2.jpg"
-                alt="tour"
-                className="w-full h-80 object-cover"
-              />
-            </div>
-          </SwiperSlide>
-        ))}
-      </Swiper>
-    </div>
-
-
-    <div>
+         </div>
       
-    </div>
-  
+     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 px-10">
+     
 
+  <PackageCard
+    image="/Images/packages-1.jpg"
+    price="449"
+    location="Italy"
+    days="3"
+    persons="2"
+    title="The New California"
+  />
+
+  <PackageCard
+    image="/Images/packages-2.jpg"
+    price="549"
+    location="Japan"
+    days="5"
+    persons="2"
+    title="Discover Japan"
+  />
+
+  <PackageCard
+    image="/Images/packages-3.jpg"
+    price="649"
+    location="Thailand"
+    days="7"
+    persons="4"
+    title="Thailand Adventure"
+  />
+
+</div>
+
+     
+  <Gallery />
+  <BookingSection/>
+  <BlogSection/>
+  <Footer/>
+   
     </>
   );
 };
